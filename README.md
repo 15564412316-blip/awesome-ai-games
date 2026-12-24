@@ -214,6 +214,9 @@ Updated 2026-11-25. Newest first in every section. A game is listed only if it i
 | [Danfo Run](https://vibegamer.io/game/danfo-run?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-games) | Drive a yellow danfo through Lagos traffic, load passengers and top the live leaderboard. The browser game that went viral in Nigeria as Lag | [Eureka](https://x.com/eureka_seamless) | Claude, GPT | [Play](https://danforun.com) |
 | [LANDFALL](https://vibegamer.io/game/landfall?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-games) | A real 3D first-person battle royale in your browser: 48 players drop onto Kray Island at dusk, loot buildings and outlast the shrinking zon | [iMninja](https://x.com/iMninja) | Claude Fable 5 | [Play](https://www.aigameshare.com/games/landfall) |
 | [Ink Warden](https://vibegamer.io/game/ink-warden?utm_source=github&utm_medium=referral&utm_campaign=awesome-ai-games) | Draw living-ink brush strokes on a rice-paper scroll to cast circle, zigzag, wave and spiral glyph spells against paper demons and bosses. | [nilni](https://x.com/nilni) | Claude Fable 5 | [Play](https://www.aigameshare.com/games/ink-warden) |
+| [Ikar](https://ikar.xtrslab.com/) | A flight simulator for the whole Earth: click a real flight that is in the air and take over its controls. | [Nik Bogataj](https://x.com/xtrs12e) | Claude | [Play](https://ikar.xtrslab.com/) |
+| [Smuk](https://smuk.xtrslab.com/?lang=en) | Ski 37 real resorts in Slovenia and Austria, with ski flying, biathlon, a snow groomer and a snowmobile. | [Nik Bogataj](https://x.com/xtrs12e) | Claude | [Play](https://smuk.xtrslab.com/?lang=en) |
+| [Volan](https://volan.xtrslab.com/?lang=en) | Drive across all of Slovenia, from the Alps to the sea, with jobs, a driving exam and police chases. | [Nik Bogataj](https://x.com/xtrs12e) | Claude | [Play](https://volan.xtrslab.com/?lang=en) |
 
 ## GPT and Codex (OpenAI)
 
